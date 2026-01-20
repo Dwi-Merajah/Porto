@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #ffffff;
+  --fg: #000000;
+}
+
+svg {
+  color: #000000;
+  opacity: 0.9;
+  filter: contrast(1.2);
+}
+
+.contact-icon svg {
+  color: #000000;
+  opacity: 1;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  font-family: 'VT323', monospace !important;
+  image-rendering: pixelated;
+  font-smooth: never;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#__next,
+main {
+  min-height: 100%;
+}
+
+* {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  scroll-behavior: auto;
+}
+
+p,
+span,
+li,
+a,
+button,
+input,
+textarea {
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  font-size: 42px;
+  letter-spacing: 2px;
+}
+
+h2 {
+  font-size: 32px;
+  letter-spacing: 1.5px;
+}
+
+h3 {
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+section,
+article,
+.card,
+div {
+  border-color: #000000;
+}
+
+button {
+  border: 2px solid #000;
+  background: #fff;
+  color: #000;
+  text-transform: uppercase;
+}
+
+button:hover {
+  background: #000;
+  color: #fff;
+}
+
+input,
+textarea {
+  border: 2px solid #000 !important;
+  background: #fff !important;
+  color: #000 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #555;
+}
+
+.bg-black {
+  background-color: #ffffff !important;
+}
+
+.text-white {
+  color: #000000 !important;
+}
+
+.bg-white\/5,
+.bg-white\/10 {
+  background-color: #f2f2f2 !important;
+}
+
+.border-white\/10 {
+  border-color: #000000 !important;
+}
+
+.shadow,
+.shadow-xl,
+.shadow-2xl,
+.shadow-\[.*\] {
+  box-shadow: none !important;
+}
+
+.blur-\[160px\],
+.blur-\[140px\],
+.blur-\[120px\],
+.blur-3xl {
+  filter: none !important;
+  opacity: 0.12;
+}
+.text-gray-400,
+.text-gray-500,
+.text-gray-600 {
+  color: #333333 !important;
+}
+
+.text-gray-300 {
+  color: #222222 !important;
+}
+
+.text-gray-200 {
+  color: #111111 !important;
+}
+a {
+  display: inline-block;
+  border: 2px solid #000;
+  background: #fff;
+  color: #000;
+  text-transform: uppercase;
+}
+
+a:hover {
+  background: #000;
+  color: #fff;
+}
